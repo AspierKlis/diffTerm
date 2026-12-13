@@ -1,0 +1,33 @@
+name: Cloud Build diffTerm (Rootless DEB)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install ldid and dpkg
+        run: brew install ldid dpkg
+
+      - name: Build diffTerm.app
+        run: make
+
+      - name: Package rootless deb
+        run: |
+          mkdir -p packaging/payload
+          cp -R build/diffTerm.app packaging/payload/diffTerm.app
+          echo "2.3" > packaging/payload/PAYLOAD.version
+          SCHEMES="rootless" OUT="dist" tools/build-deb.sh 2
+          ls -lh dist/
+
+      - name: Upload deb artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: diffterm-rootless-deb
+          path: dist/*.deb

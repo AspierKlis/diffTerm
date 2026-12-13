@@ -1,0 +1,162 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tintColor": "#4A9EBF",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "A different terminal to use. diffTerm runs a real shell on your jailbroken iPhone or iPad and draws it the way a terminal is supposed to be drawn, so the tools you already use behave the way you expect."
+        },
+        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Your screen comes back",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "When iOS reclaims diffTerm in the background, each tab's screen is saved on the way out and put back the next time you open it, under a line saying the earlier processes are gone, so old output is never mistaken for a live shell."
+        },
+        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "A real emulator",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "Written from scratch against the DEC VT500 state diagram rather than by pattern-matching escape sequences: VT100, VT220 and xterm controls, 24-bit colour, the alternate screen, scroll regions, mouse reporting (X10 through SGR), synchronized updates, Sixel graphics and iTerm2 inline images (`imgcat`). Accuracy is measured with esctest."
+        },
+        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Knows where commands begin and end",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "Shell integration marks (OSC 133) turn your scrollback into command blocks: tap to copy one command's output, jump between prompts, see exit codes and how long things took. Fish and zsh integrations ship in the bundle."
+        },
+        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "On the car's screen",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "With CarPlay, the car shows whichever terminal is open on the phone, following the cursor as output arrives. Lock the phone and the terminal is resized to fit the car. Switch tabs, scroll back through history, get an alert when a long command finishes, and press the keys a car will give an app: Ctrl-C, arrows and Return beside the text, with a key pad and — where the car allows one — its keyboard for a whole line."
+        },
+        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "At a glance",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        { "class": "DepictionTableTextView", "title": "Version", "text": "@VERSION@" },
+        { "class": "DepictionTableTextView", "title": "Package", "text": "dev.diffterm.app" },
+        { "class": "DepictionTableTextView", "title": "Emulation", "text": "VT100 / VT220 / xterm, 24-bit colour" },
+        { "class": "DepictionTableTextView", "title": "Graphics", "text": "Sixel, iTerm2 inline images" },
+        { "class": "DepictionTableTextView", "title": "Completion", "text": "700+ tools, from Fig's specs" },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source and write-up",
+          "action": "https://github.com/realAndi/diffTerm",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Requires",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "- A jailbroken iPhone or iPad on iOS 14 or later, arm64.\n- Rootless (Dopamine, palera1n), roothide (Serotonin with Bootstrap, Relaxin) or rootful (palera1n in rootful mode). Your package manager picks the matching package.\n- Nothing else: everything it needs ships in the package.\n\nThe iPad layout is implemented but has not been run on real hardware."
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Notes",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "**Sessions.** Shells run inside the app and end with it: closing a tab stops its shell, and so does iOS reclaiming the app."
+        },
+        { "class": "DepictionSeparatorView" },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "**Updates.** Builds publish automatically from the source repository. Every version stays downloadable here, so rolling back is a normal package-manager operation."
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.3",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "- CarPlay: see the terminal on the car's screen while you type on the phone.\n- The phone keeps its own size while you use it; locked, the terminal fits the car.\n- A list of tabs in the car, and an alert when a long command finishes.\n- Ctrl-C, arrows and Return beside the text, a key pad for the rest, and the car's keyboard for a whole line where the car allows it."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.2.3",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "- Keyboard opens faster.\n- Three-finger copy and paste.\n- Copy after Select All.\n- bash no longer crashes on locales iOS lacks (en_US.UTF-8, C.UTF-8)."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.2.2",
+          "useBoldText": true,
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "useRawFormat": false,
+          "markdown": "- RootHide compatibility.\n- Better Error Logging"
+        }
+      ]
+    }
+  ]
+}
